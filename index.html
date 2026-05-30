@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>КИБЕРБЕЗОПАСНОСТЬ // CYBERDEFENSE_OS v2.0.77</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Orbitron (headers) + Share Tech Mono (monospace/terminal) + Exo 2 (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <header class="hud-nav" id="hud-nav" role="banner">
+    <div class="nav-inner">
+      <!-- Logo -->
+      <div class="nav-logo">
+        <span class="logo-bracket">[</span>
+        <span class="logo-text">CYBERDEF<span class="logo-accent">_OS</span></span>
+        <span class="logo-bracket">]</span>
+        <span class="logo-version">v2.0.77</span>
+      </div>
+
+      <!-- Desktop nav links -->
+      <nav class="nav-links" role="navigation" aria-label="Основная навигация">
+        <a href="#intro"     class="nav-link" data-section="intro">01_ВВЕДЕНИЕ</a>
+        <a href="#threats"   class="nav-link" data-section="threats">02_УГРОЗЫ</a>
+        <a href="#defense"   class="nav-link" data-section="defense">03_ЗАЩИТА</a>
+        <a href="#network"   class="nav-link" data-section="network">04_СЕТИ</a>
+        <a href="#terminal"  class="nav-link" data-section="terminal">05_ТЕРМИНАЛ</a>
+      </nav>
+
+      <!-- Mobile burger -->
+      <button class="burger" id="burger-btn" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <nav class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <a href="#intro"    class="mob-link">01 // ВВЕДЕНИЕ</a>
+      <a href="#threats"  class="mob-link">02 // УГРОЗЫ</a>
+      <a href="#defense"  class="mob-link">03 // ЗАЩИТА</a>
+      <a href="#network"  class="mob-link">04 // СЕТИ</a>
+      <a href="#terminal" class="mob-link">05 // ТЕРМИНАЛ</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="hero" aria-label="Заглавный экран">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot cyan"></span>
+        <span class="eyebrow-text">СИСТЕМА АКТИВНА — УГРОЗЫ ОБНАРУЖЕНЫ — ПРОТОКОЛ ЗАПУЩЕН</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="title-line glitch" data-text="КИБЕР">КИБЕР</span>
+        <span class="title-line title-accent glitch" data-text="БЕЗОПАСНОСТЬ">БЕЗОПАСНОСТЬ</span>
+      </h1>
+      <p class="hero-subtitle">
+        Информационных систем &amp; критической инфраструктуры
+      </p>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-value" data-target="4500">0</span><span class="stat-unit">+</span>
+          <span class="stat-label">АТАК В ДЕНЬ</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true">//</div>
+        <div class="stat-item">
+          <span class="stat-value" data-target="97">0</span><span class="stat-unit">%</span>
+          <span class="stat-label">ВЕКТОРОВ ЧЕРЕЗ ЛЮДЕЙ</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true">//</div>
+        <div class="stat-item">
+          <span class="stat-value" data-target="287">0</span><span class="stat-unit"> ДН</span>
+          <span class="stat-label">СРЕДНЕЕ ВРЕМЯ ОБНАРУЖЕНИЯ</span>
+        </div>
+      </div>
+      <div class="hero-cta">
+        <a href="#intro" class="btn-primary">ИНИЦИАЛИЗИРОВАТЬ ПРОТОКОЛ</a>
+        <a href="#threats" class="btn-ghost">КАРТА УГРОЗ →</a>
+      </div>
+    </div>
+    <!-- Decorative corner elements -->
+    <div class="corner-deco tl" aria-hidden="true"></div>
+    <div class="corner-deco tr" aria-hidden="true"></div>
+    <div class="corner-deco bl" aria-hidden="true"></div>
+    <div class="corner-deco br" aria-hidden="true"></div>
+  </section>
+
+  <section class="content-section" id="intro" aria-labelledby="intro-heading">
+    <div class="section-inner">
+      <div class="section-header">
+        <div class="section-tag">МОДУЛЬ_01</div>
+        <h2 class="section-title" id="intro-heading">Введение в Кибербезопасность</h2>
+        <div class="section-divider" aria-hidden="true"></div>
+      </div>
+
+      <div class="two-col">
+        <div class="col-text fade-in">
+          <p>Кибербезопасность — это совокупность технологий, процессов и методов, направленных на защиту компьютерных систем, сетей и данных от несанкционированного доступа, повреждения или атак. В эпоху тотальной цифровизации она превратилась из технической дисциплины в стратегический государственный приоритет.</p>
+          <p>Информационная безопасность охватывает три ключевых аспекта: конфиденциальность, целостность и доступность данных — так называемая триада ЦРУ (CIA Triad). Нарушение любого из этих элементов способно нанести критический ущерб организации или государству.</p>
+        </div>
+        <div class="col-visual fade-in">
+
+          <div class="cia-triad" aria-label="Триада CIA">
+            <div class="triad-node node-c">
+              <span class="node-letter">C</span>
+              <span class="node-label">КОНФИДЕН-<br>ЦИАЛЬНОСТЬ</span>
+            </div>
+            <div class="triad-node node-i">
+              <span class="node-letter">I</span>
+              <span class="node-label">ЦЕЛОСТ-<br>НОСТЬ</span>
+            </div>
+            <div class="triad-node node-a">
+              <span class="node-letter">A</span>
+              <span class="node-label">ДОСТУП-<br>НОСТЬ</span>
+            </div>
+            <div class="triad-center">CIA</div>
+          </div>
+        </div>
+      </div>
+            <div class="special-protocol fade-in" style="margin-top: 4rem; padding: 2rem; border: 1px solid var(--border-purple); background: var(--purple-dim); clip-path: polygon(20px 0%, 100% 0%, 100% calc(100% - 20px), calc(100% - 20px) 100%, 0% 100%, 0% 20px);">
+    <h3 class="subsection-title" style="margin-top: 0; color: var(--purple);">ПРОТОКОЛ: ZERO TRUST (НУЛЕВОЕ ДОВЕРИЕ)</h3>
+    <p>Современная парадигма безопасности, основанная на принципе <strong>«никому не доверяй, всегда проверяй»</strong>. В отличие от традиционной защиты периметра, Zero Trust предполагает, что угроза может находиться как снаружи, так и внутри сети.</p>
+    <ul style="margin-top: 1rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; font-family: var(--font-mono); font-size: 0.8rem;">
+        <li><span style="color: var(--purple);">[01]</span> Постоянная верификация</li>
+        <li><span style="color: var(--purple);">[02]</span> Минимальные привилегии</li>
+        <li><span style="color: var(--purple);">[03]</span> Микросегментация сети</li>
+    </ul>
+</div>
+
+      <h3 class="subsection-title fade-in">Ключевые принципы</h3>
+      <div class="cards-grid fade-in">
+        <div class="card">
+          <div class="card-icon">⚡</div>
+          <h4 class="card-title">Превентивная защита</h4>
+          <p class="card-text">Предотвращение угроз до их реализации через анализ рисков, моделирование угроз и регулярные аудиты безопасности инфраструктуры.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🛡</div>
+          <h4 class="card-title">Эшелонированная оборона</h4>
+          <p class="card-text">Многоуровневая система защиты: периметровая, сетевая, хостовая и прикладная безопасность работают как единая интегрированная система.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🔍</div>
+          <h4 class="card-title">Непрерывный мониторинг</h4>
+          <p class="card-text">Постоянное наблюдение за состоянием систем с использованием SIEM-решений, IDS/IPS и поведенческой аналитики на основе машинного обучения.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">↩</div>
+          <h4 class="card-title">Реагирование на инциденты</h4>
+          <p class="card-text">Структурированный процесс обнаружения, сдерживания, устранения и восстановления после кибератак. Метрики: MTTD, MTTR, MTTC.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">⚙</div>
+          <h4 class="card-title">Управление уязвимостями</h4>
+          <p class="card-text">Систематический поиск, классификация и устранение уязвимостей через пентесты, сканирование CVE и программы Bug Bounty.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🎓</div>
+          <h4 class="card-title">Человеческий фактор</h4>
+          <p class="card-text">Обучение персонала, фишинговые симуляции и формирование культуры кибербезопасности — 97% атак нацелены на людей, а не на машины.</p>
+        </div>
+      </div>
+
+      <h3 class="subsection-title fade-in">История развития</h3>
+      <div class="accordion fade-in" id="history-accordion">
+        <div class="acc-item">
+          <button class="acc-trigger" aria-expanded="false">
+            <span class="acc-year">1970-е</span>
+            <span class="acc-title">Зарождение: первые вирусы и фаги</span>
+            <span class="acc-arrow" aria-hidden="true">▶</span>
+          </button>
+          <div class="acc-body">
+            <p>Программа Creeper (1971) — первый самовоспроизводящийся код, распространявшийся по ARPANET. Reaper — первая программа для борьбы с вирусами. Эпоха наивного программирования без концепции безопасности.</p>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-trigger" aria-expanded="false">
+            <span class="acc-year">1980-е</span>
+            <span class="acc-title">Коммерциализация угроз: Morris Worm и первые антивирусы</span>
+            <span class="acc-arrow" aria-hidden="true">▶</span>
+          </button>
+          <div class="acc-body">
+            <p>Червь Морриса (1988) заразил 6000 машин — около 10% тогдашнего интернета. Появление первых коммерческих антивирусных программ. Создание CERT/CC при Университете Карнеги-Меллон для координации реагирования на инциденты.</p>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-trigger" aria-expanded="false">
+            <span class="acc-year">1990-е</span>
+            <span class="acc-title">Эпоха интернета: брандмауэры и криптография</span>
+            <span class="acc-arrow" aria-hidden="true">▶</span>
+          </button>
+          <div class="acc-body">
+            <p>Массовое распространение интернета породило новые угрозы. Появление коммерческих межсетевых экранов, SSL/TLS для защиты транзакций, PGP для шифрования почты. Первые законодательные акты о компьютерных преступлениях в США и Европе.</p>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-trigger" aria-expanded="false">
+            <span class="acc-year">2000-е</span>
+            <span class="acc-title">Киберпреступность как бизнес: ботнеты и APT-группы</span>
+            <span class="acc-arrow" aria-hidden="true">▶</span>
+          </button>
+          <div class="acc-body">
+            <p>Stuxnet (2010) — первое кибероружие государственного уровня, атаковавшее иранские ядерные центрифуги. Появление организованной киберпреступности, продажи эксплойтов на чёрном рынке (0-day). GDPR начинает формироваться как регуляторный ответ на утечки данных.</p>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-trigger" aria-expanded="false">
+            <span class="acc-year">2020-е</span>
+            <span class="acc-title">ИИ и квантовые угрозы: новая реальность</span>
+            <span class="acc-arrow" aria-hidden="true">▶</span>
+          </button>
+          <div class="acc-body">
+            <p>Атаки с использованием ИИ (deepfake, AI-фишинг), угроза квантовых вычислений для существующей криптографии, атаки на цепочки поставок (SolarWinds). Концепции Zero Trust и SASE становятся новым стандартом архитектуры безопасности.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section section-dark" id="threats" aria-labelledby="threats-heading">
+    <div class="section-inner">
+      <div class="section-header">
+        <div class="section-tag">МОДУЛЬ_02</div>
+        <h2 class="section-title" id="threats-heading">Типы киберугроз</h2>
+        <div class="section-divider" aria-hidden="true"></div>
+      </div>
+
+      <div class="threat-level-bar fade-in" role="meter" aria-label="Текущий уровень угрозы: КРИТИЧЕСКИЙ" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+        <span class="tl-label">УРОВЕНЬ УГРОЗЫ СИСТЕМЫ:</span>
+        <div class="tl-bar">
+          <div class="tl-fill"></div>
+        </div>
+        <span class="tl-value red-text">КРИТИЧЕСКИЙ</span>
+      </div>
+
+      <div class="tabs-container fade-in" role="tablist" aria-label="Категории угроз">
+        <button class="tab-btn active" role="tab" aria-selected="true"  aria-controls="tab-malware"  id="tbtn-malware">ВРЕДОНОСНОЕ ПО</button>
+        <button class="tab-btn"        role="tab" aria-selected="false" aria-controls="tab-phishing" id="tbtn-phishing">ФИШИНГ & СОЦИНЖ</button>
+        <button class="tab-btn"        role="tab" aria-selected="false" aria-controls="tab-network"  id="tbtn-network-threats">СЕТЕВЫЕ АТАКИ</button>
+        <button class="tab-btn"        role="tab" aria-selected="false" aria-controls="tab-apt"      id="tbtn-apt">APT & ИНСАЙДЕРЫ</button>
+      </div>
+
+      <div class="tab-panel active" id="tab-malware" role="tabpanel" aria-labelledby="tbtn-malware">
+        <div class="threat-cards">
+          <div class="threat-card" style="--accent:#ff003c">
+            <div class="tc-header">
+              <span class="tc-icon">☣</span>
+              <span class="tc-name">Вирусы</span>
+              <span class="tc-severity" style="color:#ff003c">КРИТИЧНО</span>
+            </div>
+            <p>Программы, прикрепляющиеся к легитимным файлам и распространяющиеся при их запуске. Модифицируют или уничтожают данные, могут вывести систему из строя. Примеры: ILOVEYOU, Melissa, CIH (Чернобыль).</p>
+            <div class="tc-tags"><span class="tc-tag">Саморепликация</span><span class="tc-tag">Заражение файлов</span></div>
+          </div>
+          <div class="threat-card" style="--accent:#ff003c">
+            <div class="tc-header">
+              <span class="tc-icon">🔒</span>
+              <span class="tc-name">Программы-вымогатели</span>
+              <span class="tc-severity" style="color:#ff003c">КРИТИЧНО</span>
+            </div>
+            <p>Шифруют файлы жертвы и требуют выкуп за ключ дешифровки. Наносят многомиллиардный ущерб ежегодно. Распространяются через фишинг, RDP-брутфорс, уязвимости VPN. Примеры: WannaCry, Petya/NotPetya, REvil, LockBit.</p>
+            <div class="tc-tags"><span class="tc-tag">Шифрование</span><span class="tc-tag">Выкуп</span><span class="tc-tag">RaaS</span></div>
+          </div>
+          <div class="threat-card" style="--accent:#fcee0a">
+            <div class="tc-header">
+              <span class="tc-icon">🐎</span>
+              <span class="tc-name">Трояны</span>
+              <span class="tc-severity" style="color:#fcee0a">ВЫСОКИЙ</span>
+            </div>
+            <p>Маскируются под легитимное ПО. После запуска создают бэкдоры, крадут учётные данные, включают устройство в ботнет или загружают дополнительные компоненты. RAT (Remote Access Trojan) даёт полный контроль над системой.</p>
+            <div class="tc-tags"><span class="tc-tag">RAT</span><span class="tc-tag">Бэкдор</span><span class="tc-tag">Стилер</span></div>
+          </div>
+          <div class="threat-card" style="--accent:#fcee0a">
+            <div class="tc-header">
+              <span class="tc-icon">🐛</span>
+              <span class="tc-name">Черви</span>
+              <span class="tc-severity" style="color:#fcee0a">ВЫСОКИЙ</span>
+            </div>
+            <p>Распространяются автономно без участия пользователя, используя уязвимости сетевых протоколов. Способны парализовать целые корпоративные сети. Conficker заразил более 9 миллионов машин по всему миру.</p>
+            <div class="tc-tags"><span class="tc-tag">Самораспространение</span><span class="tc-tag">Сеть</span></div>
+          </div>
+          <div class="threat-card" style="--accent:#00f0ff">
+            <div class="tc-header">
+              <span class="tc-icon">👁</span>
+              <span class="tc-name">Шпионское ПО</span>
+              <span class="tc-severity" style="color:#00f0ff">СРЕДНИЙ</span>
+            </div>
+            <p>Скрытно собирают информацию: нажатия клавиш (кейлоггеры), снимки экрана, данные браузера, переписку. Pegasus — известнейший пример шпионского ПО государственного уровня для атак на мобильные устройства.</p>
+            <div class="tc-tags"><span class="tc-tag">Кейлоггер</span><span class="tc-tag">Скриншоты</span><span class="tc-tag">Стелс</span></div>
+          </div>
+          <div class="threat-card" style="--accent:#00f0ff">
+            <div class="tc-header">
+              <span class="tc-icon">🥷</span>
+              <span class="tc-name">Руткиты</span>
+              <span class="tc-severity" style="color:#00f0ff">СРЕДНИЙ</span>
+            </div>
+            <p>Глубоко встраиваются в ОС или прошивку (буткиты), скрывая своё присутствие. Обнаружение крайне затруднено стандартными средствами. Могут пережить переустановку ОС при заражении UEFI/BIOS.</p>
+            <div class="tc-tags"><span class="tc-tag">Стелс</span><span class="tc-tag">UEFI</span><span class="tc-tag">Persistence</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="tab-phishing" role="tabpanel" aria-labelledby="tbtn-phishing" hidden>
+        <div class="phishing-layout">
+          <div class="phishing-stat-block fade-in">
+            <div class="big-stat">
+              <span class="big-number">3.4</span>
+              <span class="big-unit">МЛРД</span>
+              <span class="big-desc">фишинговых писем отправляется ЕЖЕДНЕВНО</span>
+            </div>
+          </div>
+          <div class="phishing-types fade-in">
+            <div class="ph-type">
+              <span class="ph-icon">✉</span>
+              <div>
+                <strong>Email-фишинг</strong>
+                <p>Массовая рассылка поддельных писем от имени банков, госорганов, сервисов. Цель — похищение учётных данных или установка вредоносного ПО через вложения и ссылки.</p>
+              </div>
+            </div>
+            <div class="ph-type">
+              <span class="ph-icon">🎯</span>
+              <div>
+                <strong>Целевой фишинг (Spear Phishing)</strong>
+                <p>Персонализированные атаки на конкретных лиц с использованием OSINT. Злоумышленник изучает жертву заранее, создавая убедительный контекст для обмана.</p>
+              </div>
+            </div>
+            <div class="ph-type">
+              <span class="ph-icon">🐋</span>
+              <div>
+                <strong>Уэйлинг (Whaling)</strong>
+                <p>Атаки на топ-менеджеров (CEO, CFO). Поддельные письма якобы от юридических фирм, регуляторов или партнёров. BEC (Business Email Compromise) наносит ущерб до $50 млрд в год.</p>
+              </div>
+            </div>
+            <div class="ph-type">
+              <span class="ph-icon">📱</span>
+              <div>
+                <strong>Смишинг и Вишинг</strong>
+                <p>Фишинг через SMS (смишинг) и голосовые звонки (вишинг). ИИ-технологии синтеза голоса позволяют имитировать родственников и коллег жертвы с высокой точностью.</p>
+              </div>
+            </div>
+            <div class="ph-type">
+              <span class="ph-icon">💧</span>
+              <div>
+                <strong>Атака водопоя (Watering Hole)</strong>
+                <p>Компрометация сайтов, регулярно посещаемых целевой аудиторией. При заходе жертвы — автоматическая установка malware через 0-day уязвимости браузера.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="tab-network" role="tabpanel" aria-labelledby="tbtn-network-threats" hidden>
+        <div class="network-threats-grid fade-in">
+          <div class="nt-card">
+            <h4>DDoS-атаки</h4>
+            <div class="nt-bar-wrap">
+              <div class="nt-bar" style="--pct:92%"></div><span>92% систем уязвимы</span>
+            </div>
+            <p>Перегрузка серверов паразитным трафиком с сотен тысяч устройств ботнета. Volumetric (Gbps), Protocol (SYN Flood), Application Layer (HTTP Flood). Рекорд: 3.47 Tbps (Microsoft Azure, 2021).</p>
+          </div>
+          <div class="nt-card">
+            <h4>Man-in-the-Middle</h4>
+            <div class="nt-bar-wrap">
+              <div class="nt-bar" style="--pct:75%"></div><span>75% публичных Wi-Fi уязвимы</span>
+            </div>
+            <p>Перехват и модификация трафика между двумя сторонами. ARP Spoofing, DNS Spoofing, SSL Stripping — атакующий становится невидимым посредником в коммуникации.</p>
+          </div>
+          <div class="nt-card">
+            <h4>SQL-инъекции</h4>
+            <div class="nt-bar-wrap">
+              <div class="nt-bar" style="--pct:68%"></div><span>68% веб-приложений</span>
+            </div>
+            <p>Внедрение вредоносного SQL-кода через незащищённые поля ввода. Позволяет читать, изменять, удалять данные БД, обходить аутентификацию, выполнять команды ОС.</p>
+          </div>
+          <div class="nt-card">
+            <h4>Cross-Site Scripting</h4>
+            <div class="nt-bar-wrap">
+              <div class="nt-bar" style="--pct:80%"></div><span>80% веб-сайтов</span>
+            </div>
+            <p>Внедрение вредоносных скриптов в веб-страницы, просматриваемые другими пользователями. Похищение сессионных куки, перенаправление на фишинговые сайты, кейлоггинг в браузере.</p>
+          </div>
+          <div class="nt-card">
+            <h4>Атаки на цепочку поставок</h4>
+            <div class="nt-bar-wrap">
+              <div class="nt-bar" style="--pct:55%"></div><span>Рост +742% за 3 года</span>
+            </div>
+            <p>Компрометация сторонних поставщиков ПО или оборудования для получения доступа к конечным целям. SolarWinds Orion (2020) затронул более 18 000 организаций, включая государственные ведомства США.</p>
+          </div>
+          <div class="nt-card">
+            <h4>Zero-Day Эксплойты</h4>
+            <div class="nt-bar-wrap">
+              <div class="nt-bar" style="--pct:45%"></div><span>Нет патча на момент атаки</span>
+            </div>
+            <p>Использование неизвестных разработчику уязвимостей. Стоимость на чёрном рынке: от $50K до $2.5M за один эксплойт для iOS. Разработчики имеют «ноль дней» для реакции до публичного раскрытия.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="tab-apt" role="tabpanel" aria-labelledby="tbtn-apt" hidden>
+        <div class="apt-layout fade-in">
+          <div class="apt-intro">
+            <p>APT (Advanced Persistent Threat) — высококвалифицированные, хорошо финансируемые группировки, осуществляющие долгосрочные целенаправленные атаки. Как правило, спонсируются государствами или организованной преступностью. Средняя продолжительность незамеченного присутствия в сети — 287 дней.</p>
+          </div>
+          <div class="apt-groups">
+            <div class="apt-group">
+              <span class="apt-tag" style="color:#ff003c">APT29 / Cozy Bear</span>
+              <p>Приписывается СВР России. Ответственны за взлом DNC (2016), атаку на SolarWinds (2020). Используют изощрённые техники обхода EDR и легитимные облачные сервисы для C2.</p>
+            </div>
+            <div class="apt-group">
+              <span class="apt-tag" style="color:#fcee0a">Lazarus Group</span>
+              <p>Связана с КНДР. Ответственны за взлом Sony Pictures (2014), кражу $81M из ЦБ Бангладеш (2016), распространение WannaCry (2017). Финансирование программы вооружений Северной Кореи.</p>
+            </div>
+            <div class="apt-group">
+              <span class="apt-tag" style="color:#00f0ff">APT41 / Winnti</span>
+              <p>Китайская группировка, совмещающая кибершпионаж и киберпреступность. Атакует фармацевтику, технологии, телеком для промышленного шпионажа и финансовой выгоды одновременно.</p>
+            </div>
+          </div>
+          <div class="insider-section">
+            <h4 class="insider-title">Инсайдерские угрозы</h4>
+            <div class="insider-types">
+              <div class="ins-type">
+                <span class="ins-icon" style="color:#ff003c">●</span>
+                <div><strong>Злонамеренный инсайдер</strong> — сотрудник, сознательно наносящий ущерб: саботаж, кража данных, продажа информации конкурентам.</div>
+              </div>
+              <div class="ins-type">
+                <span class="ins-icon" style="color:#fcee0a">●</span>
+                <div><strong>Небрежный инсайдер</strong> — нарушения из-за некомпетентности или халатности: открытие фишинговых писем, использование слабых паролей, неавторизованные устройства.</div>
+              </div>
+              <div class="ins-type">
+                <span class="ins-icon" style="color:#00f0ff">●</span>
+                <div><strong>Скомпрометированный инсайдер</strong> — легитимный пользователь, аккаунт которого захвачен злоумышленником без его ведома.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section" id="defense" aria-labelledby="defense-heading">
+    <div class="section-inner">
+      <div class="section-header">
+        <div class="section-tag">МОДУЛЬ_03</div>
+        <h2 class="section-title" id="defense-heading">Механизмы защиты</h2>
+        <div class="section-divider" aria-hidden="true"></div>
+      </div>
+
+      <div class="defense-layers fade-in" aria-label="Уровни защиты">
+        <div class="layer" style="--i:5">
+          <span class="layer-label">ПЕРИМЕТР</span>
+          <span class="layer-desc">Брандмауэры, IPS, DMZ</span>
+        </div>
+        <div class="layer" style="--i:4">
+          <span class="layer-label">СЕТЬ</span>
+          <span class="layer-desc">Сегментация, VLAN, NAC</span>
+        </div>
+        <div class="layer" style="--i:3">
+          <span class="layer-label">ХОСТ</span>
+          <span class="layer-desc">EDR, HIPS, Patch Management</span>
+        </div>
+        <div class="layer" style="--i:2">
+          <span class="layer-label">ПРИЛОЖЕНИЯ</span>
+          <span class="layer-desc">WAF, SAST/DAST, DevSecOps</span>
+        </div>
+        <div class="layer" style="--i:1">
+          <span class="layer-label">ДАННЫЕ</span>
+          <span class="layer-desc">Шифрование, DLP, IAM</span>
+        </div>
+        <div class="layer layer-core" style="--i:0">
+          <span class="layer-label">ЯДРО</span>
+          <span class="layer-desc">Критические активы</span>
+        </div>
+      </div>
+
+      <div class="two-col-defense fade-in">
+        <div class="defense-block">
+          <h3 class="def-title cyan-text">Технические средства</h3>
+          <div class="def-item">
+            <div class="def-hdr">
+              <span class="def-icon">🔥</span>
+              <span>Межсетевые экраны (Next-Gen Firewall)</span>
+            </div>
+            <p>NGFW анализируют трафик на уровне приложений (L7), интегрируются с базами репутации IP, блокируют C2-коммуникации вредоносного ПО. Возможности: deep packet inspection, SSL/TLS-инспекция, sandbox-интеграция.</p>
+          </div>
+          <div class="def-item">
+            <div class="def-hdr">
+              <span class="def-icon">🔐</span>
+              <span>Многофакторная аутентификация (MFA)</span>
+            </div>
+            <p>Сочетание нескольких факторов: знание (пароль), владение (токен, смартфон), биометрия (отпечаток, Face ID). MFA блокирует 99.9% автоматизированных атак по данным Microsoft.</p>
+          </div>
+          <div class="def-item">
+            <div class="def-hdr">
+              <span class="def-icon">🔑</span>
+              <span>Шифрование данных</span>
+            </div>
+            <p>AES-256 для данных в покое, TLS 1.3 для данных в движении, E2EE для мессенджеров. Постквантовая криптография (CRYSTALS-Kyber, CRYSTALS-Dilithium) готовится к переходу на NIST-стандарты 2024 года.</p>
+          </div>
+          <div class="def-item">
+            <div class="def-hdr">
+              <span class="def-icon">🧠</span>
+              <span>SIEM и XDR</span>
+            </div>
+            <p>Централизованный сбор, корреляция и анализ событий безопасности из всех источников. XDR расширяет SIEM на конечные точки, почту, облако. AI-движки снижают MTTD с недель до минут.</p>
+          </div>
+        </div>
+
+        <div class="defense-block">
+          <h3 class="def-title yellow-text">Организационные меры</h3>
+          <div class="def-item">
+            <div class="def-hdr">
+              <span class="def-icon">📋</span>
+              <span>Политики безопасности (ISMS)</span>
+            </div>
+            <p>ISO/IEC 27001 — международный стандарт системы управления информационной безопасностью. Определяет требования к политикам, процедурам, контролям и аудитам. Сертификация подтверждает зрелость программы ИБ.</p>
+          </div>
+          <div class="def-item">
+            <div class="def-hdr">
+              <span class="def-icon">🔄</span>
+              <span>Управление патчами и уязвимостями</span>
+            </div>
+            <p>72% нарушений используют уязвимости с доступным патчем. Регулярное сканирование (Nessus, Qualys), приоритизация по CVSS, SLA для критических патчей: до 24 часов. Программы Bug Bounty для проактивного поиска.</p>
+          </div>
+          <div class="def-item">
+            <div class="def-hdr">
+              <span class="def-icon">🏋</span>
+              <span>Тренинги и пентесты</span>
+            </div>
+            <p>Red Team / Blue Team / Purple Team учения. Симуляции APT-атак (adversary simulation), тестирование на проникновение по методологии PTES. Регулярные фишинговые симуляции снижают кликабельность с 32% до 5%.</p>
+          </div>
+          <div class="def-item">
+            <div class="def-hdr">
+              <span class="def-icon">📦</span>
+              <span>Планирование непрерывности (BCP/DR)</span>
+            </div>
+            <p>RTO (Recovery Time Objective) и RPO (Recovery Point Objective) определяют допустимые параметры восстановления. Резервное копирование по правилу 3-2-1: 3 копии, 2 носителя, 1 вне периметра.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="zero-trust-block fade-in">
+        <h3 class="zt-title">Архитектура Zero Trust</h3>
+        <p class="zt-desc">«Никому не доверяй, всегда проверяй» — основной принцип современной безопасности. Zero Trust отвергает концепцию периметра: ни один пользователь или система не получает доверие автоматически, независимо от местонахождения.</p>
+        <div class="zt-pillars">
+          <div class="zt-pillar">
+            <div class="zt-icon">👤</div>
+            <div class="zt-pillar-title">Идентичность</div>
+            <p>Строгая аутентификация каждого пользователя при каждом доступе. RBAC, JIT-доступ, PAM для привилегированных учётных записей.</p>
+          </div>
+          <div class="zt-pillar">
+            <div class="zt-icon">💻</div>
+            <div class="zt-pillar-title">Устройства</div>
+            <p>Каждое устройство проверяется на соответствие политикам перед предоставлением доступа. MDM, EDR, device health attestation.</p>
+          </div>
+          <div class="zt-pillar">
+            <div class="zt-icon">🌐</div>
+            <div class="zt-pillar-title">Сеть</div>
+            <p>Микросегментация, шифрование всего трафика E-W, SW-defined perimeter. Устранение понятия «доверенной внутренней сети».</p>
+          </div>
+          <div class="zt-pillar">
+            <div class="zt-icon">📱</div>
+            <div class="zt-pillar-title">Приложения</div>
+            <p>Доступ предоставляется только к конкретному приложению, а не к сети в целом. ZTNA заменяет традиционный VPN.</p>
+          </div>
+          <div class="zt-pillar">
+            <div class="zt-icon">📊</div>
+            <div class="zt-pillar-title">Данные</div>
+            <p>Классификация, маркировка, DLP. Шифрование данных везде — в покое, в движении и в использовании (confidential computing).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section section-dark" id="network" aria-labelledby="network-heading">
+    <div class="section-inner">
+      <div class="section-header">
+        <div class="section-tag">МОДУЛЬ_04</div>
+        <h2 class="section-title" id="network-heading">Сетевая безопасность</h2>
+        <div class="section-divider" aria-hidden="true"></div>
+      </div>
+
+      <div class="network-intro fade-in">
+        <p>Сетевая безопасность защищает инфраструктуру передачи данных от несанкционированного доступа, злоупотреблений и атак. Включает аппаратные и программные технологии, охватывая физический, канальный, сетевой, транспортный и прикладной уровни модели OSI.</p>
+      </div>
+
+      <h3 class="subsection-title fade-in">Безопасность сетевых протоколов</h3>
+      <div class="proto-table-wrap fade-in">
+        <table class="proto-table" role="table" aria-label="Таблица безопасности протоколов">
+          <thead>
+            <tr>
+              <th>Протокол</th>
+              <th>Уязвимости</th>
+              <th>Защита</th>
+              <th>Статус</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="proto-name">HTTP</td>
+              <td>Передача в открытом виде, MITM, XSS</td>
+              <td>Мигрировать на HTTPS (TLS 1.3)</td>
+              <td><span class="status-badge red">НЕБЕЗОПАСЕН</span></td>
+            </tr>
+            <tr>
+              <td class="proto-name">DNS</td>
+              <td>DNS Spoofing, Cache Poisoning, DNS Tunneling</td>
+              <td>DNSSEC, DNS over HTTPS/TLS</td>
+              <td><span class="status-badge yellow">УЯЗВИМ</span></td>
+            </tr>
+            <tr>
+              <td class="proto-name">SSH v2</td>
+              <td>Брутфорс, слабые ключи, старые алгоритмы</td>
+              <td>Ключи Ed25519, 2FA, fail2ban, AllowUsers</td>
+              <td><span class="status-badge cyan">БЕЗОПАСЕН*</span></td>
+            </tr>
+            <tr>
+              <td class="proto-name">TLS 1.3</td>
+              <td>Уязвимости реализации, конфигурации</td>
+              <td>Актуальные шифры, HSTS, cert pinning</td>
+              <td><span class="status-badge cyan">БЕЗОПАСЕН</span></td>
+            </tr>
+            <tr>
+              <td class="proto-name">BGP</td>
+              <td>Route Hijacking, BGP Leaks (AS hijacking)</td>
+              <td>RPKI, Route Origin Validation, BGPSEC</td>
+              <td><span class="status-badge red">КРИТИЧЕН</span></td>
+            </tr>
+            <tr>
+              <td class="proto-name">Wi-Fi WPA3</td>
+              <td>Dragonblood, Evil Twin, PMKID</td>
+              <td>WPA3-Enterprise, 802.1X, отдельный SSID</td>
+              <td><span class="status-badge yellow">ЧАСТИЧНО</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="net-two-col fade-in">
+        <div class="net-block">
+          <h3 class="net-block-title">VPN и удалённый доступ</h3>
+          <p>Традиционный VPN создаёт зашифрованный туннель, но предоставляет широкий доступ к сети. Современный подход — ZTNA (Zero Trust Network Access), предоставляющий доступ только к конкретным приложениям на основе контекста: кто, что, откуда, когда и зачем.</p>
+          <div class="protocol-comparison">
+            <div class="proto-comp-item">
+              <span class="proto-comp-name">OpenVPN</span>
+              <span class="proto-comp-detail">TLS 1.3, открытый код, гибкость конфигурации</span>
+            </div>
+            <div class="proto-comp-item">
+              <span class="proto-comp-name">WireGuard</span>
+              <span class="proto-comp-detail">~4000 строк кода, ChaCha20, значительно быстрее OpenVPN</span>
+            </div>
+            <div class="proto-comp-item">
+              <span class="proto-comp-name">IPsec/IKEv2</span>
+              <span class="proto-comp-detail">Стандарт для корпоративных сред, поддержка MOBIKE</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="net-block">
+          <h3 class="net-block-title">Сегментация сети</h3>
+          <p>Разделение сети на изолированные сегменты ограничивает распространение атак (lateral movement). Нарушитель, проникший в один сегмент, не получает автоматический доступ ко всей сети.</p>
+          <div class="segmentation-list">
+            <div class="seg-item">
+              <span class="seg-icon cyan-text">◆</span>
+              <div><strong>VLAN</strong> — виртуальная сегментация на уровне L2. Разделение по функциям: серверная, пользовательская, DMZ, IoT.</div>
+            </div>
+            <div class="seg-item">
+              <span class="seg-icon yellow-text">◆</span>
+              <div><strong>Микросегментация</strong> — гранулярная политика до уровня отдельной рабочей нагрузки. Реализуется через SDN или host-based firewall.</div>
+            </div>
+            <div class="seg-item">
+              <span class="seg-icon red-text">◆</span>
+              <div><strong>DMZ</strong> — буферная зона между интернетом и внутренней сетью для публичных сервисов (веб, почта, DNS).</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section terminal-section" id="terminal" aria-labelledby="terminal-heading">
+    <div class="section-inner">
+      <div class="section-header">
+        <div class="section-tag">МОДУЛЬ_05</div>
+        <h2 class="section-title" id="terminal-heading">Интерактивный Терминал</h2>
+        <div class="section-divider" aria-hidden="true"></div>
+      </div>
+
+      <div class="terminal-wrapper fade-in">
+        <div class="terminal-window" role="application" aria-label="Интерактивный терминал">
+          <div class="terminal-title-bar">
+            <div class="term-dots">
+              <span class="term-dot red"></span>
+              <span class="term-dot yellow"></span>
+              <span class="term-dot green"></span>
+            </div>
+            <span class="term-title">CYBERDEF_OS — SECURITY_CONSOLE v2.0.77</span>
+            <span class="term-uptime" id="term-uptime"></span>
+          </div>
+          <div class="terminal-output" id="terminal-output" aria-live="polite" aria-atomic="false">
+          </div>
+          <div class="terminal-input-line">
+            <span class="term-prompt">root@cyberdef:~#</span>
+            <input type="text" id="term-input" class="term-input" autocomplete="off" spellcheck="false" placeholder="введите команду..." aria-label="Ввод команды терминала" />
+          </div>
+        </div>
+
+
+        <div class="term-hints">
+          <p class="hints-label">Доступные команды:</p>
+          <div class="hints-grid">
+            <button class="hint-btn" data-cmd="help">help</button>
+            <button class="hint-btn" data-cmd="scan">scan</button>
+            <button class="hint-btn" data-cmd="threats">threats</button>
+            <button class="hint-btn" data-cmd="tips">tips</button>
+            <button class="hint-btn" data-cmd="status">status</button>
+            <button class="hint-btn" data-cmd="encrypt">encrypt</button>
+            <button class="hint-btn" data-cmd="matrix">matrix</button>
+            <button class="hint-btn" data-cmd="clear">clear</button>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="subsection-title fade-in" style="margin-top:3rem">Ключевые советы по безопасности</h3>
+      <div class="tips-grid fade-in">
+        <div class="tip-card">
+          <span class="tip-num">01</span>
+          <h4>Используйте менеджер паролей</h4>
+          <p>Генерируйте уникальные пароли длиной 20+ символов для каждого сервиса. Bitwarden (открытый код), 1Password, KeePassXC — надёжные решения. Никогда не повторяйте пароли.</p>
+        </div>
+        <div class="tip-card">
+          <span class="tip-num">02</span>
+          <h4>Включите MFA везде</h4>
+          <p>Аппаратный ключ (YubiKey, Passkey) → TOTP-приложение (Aegis, Authy) → SMS. SMS наименее безопасен из-за SIM-swapping, но всё равно лучше, чем ничего.</p>
+        </div>
+        <div class="tip-card">
+          <span class="tip-num">03</span>
+          <h4>Обновляйте ПО незамедлительно</h4>
+          <p>72 часа после публикации CVE — период максимальной опасности. Включите автообновления для ОС и критичных приложений. Тестовая среда для патчей — обязательна в корпоративной среде.</p>
+        </div>
+        <div class="tip-card">
+          <span class="tip-num">04</span>
+          <h4>Шифруйте диски</h4>
+          <p>BitLocker (Windows), FileVault (macOS), LUKS (Linux) — полное шифрование диска защищает данные при физической краже устройства. VeraCrypt для портативных зашифрованных контейнеров.</p>
+        </div>
+        <div class="tip-card">
+          <span class="tip-num">05</span>
+          <h4>Резервные копии по правилу 3-2-1</h4>
+          <p>3 копии данных, на 2 различных типах носителей, 1 — хранится вне основного места (офлайн или в другом дата-центре). Тестируйте восстановление регулярно — бекап без проверки не существует.</p>
+        </div>
+        <div class="tip-card">
+          <span class="tip-num">06</span>
+          <h4>Проверяйте цифровые подписи</h4>
+          <p>Перед установкой ПО проверяйте контрольные суммы SHA-256 и GPG-подписи. Активируйте Secure Boot. Используйте только официальные каналы загрузки программного обеспечения.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo">CYBERDEF<span class="logo-accent">_OS</span></div>
+          <p class="footer-desc">Информационный ресурс по кибербезопасности информационных систем. Все материалы носят образовательный характер.</p>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Разделы</h4>
+          <ul class="footer-links">
+            <li><a href="#intro">Введение</a></li>
+            <li><a href="#threats">Типы угроз</a></li>
+            <li><a href="#defense">Защита</a></li>
+            <li><a href="#network">Сетевая безопасность</a></li>
+            <li><a href="#terminal">Терминал</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Стандарты</h4>
+          <ul class="footer-links">
+            <li>ISO/IEC 27001</li>
+            <li>NIST CSF 2.0</li>
+            <li>MITRE ATT&amp;CK</li>
+            <li>PCI DSS v4.0</li>
+            <li>GDPR / 152-ФЗ</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Статус системы</h4>
+          <div class="sys-status">
+            <div class="sys-item"><span class="sys-dot green"></span>Брандмауэр: АКТИВЕН</div>
+            <div class="sys-item"><span class="sys-dot green"></span>IDS/IPS: МОНИТОРИНГ</div>
+            <div class="sys-item"><span class="sys-dot yellow"></span>Угрозы: ОБНАРУЖЕНЫ</div>
+            <div class="sys-item"><span class="sys-dot red"></span>Уровень: КРИТИЧЕСКИЙ</div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2077 CYBERDEF_OS — Образовательный ресурс</span>
+        <span class="footer-build">BUILD: CP2077-SEC // ПРОТОКОЛ АКТИВЕН</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scroll-top" aria-label="Наверх" title="Наверх">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
